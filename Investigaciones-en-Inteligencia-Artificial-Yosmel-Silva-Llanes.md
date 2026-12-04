@@ -12,6 +12,9 @@ aprendizaje continuo y pruebas prácticas, junto con un acceso separado al resto
 * **Lograr Comprensión y Verificación Estructural en Modelos LLM Mediante Información de Firmas Posicionales (1111, 1234 y Huellas)**  
   DOI: https://doi.org/10.5281/zenodo.24760255
 
+* **Lograr Comprensión y Verificación Estructural en Modelos LLM Mediante Información de Firmas Posicionales (1111, 1234 y Huellas)
+https://doi.org/10.5281/zenodo.24760255
+
 * **Cómo Mejorar la Identificación en Imágenes, Audio y Texto en Sistemas de Inteligencia Artificial**  
   DOI: https://doi.org/10.5281/zenodo.23427156
 
