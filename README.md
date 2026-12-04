@@ -2,7 +2,7 @@
 
 > *"La verdad quien te aprecia y desea conocer, será quien estará buscando y aunque encuentre sin dejar de buscar y cada vez más alcanzar."*
 
-Hispanоamericano. Inventor independiente y pensador autodidacta. Todo lo que comparto es gratuito — puede emplearse como se quiera, sin reclamar nada. El objetivo es ayudar al avance tecnológico y personal de la humanidad.
+Hispanоamericano. Inventor independiente y pensador autodidacta. El objetivo es ayudar al avance tecnológico y personal de la humanidad.
 
 ---
 
