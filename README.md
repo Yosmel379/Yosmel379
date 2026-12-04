@@ -1,4 +1,4 @@
-# Yosmel Silva — Inventor & Autodidacta
+# Yosmel Silva Llanes — Inventor & Autodidacta
 
 > *"La verdad quien te aprecia y desea conocer, será quien estará buscando y aunque encuentre sin dejar de buscar y cada vez más alcanzar."*
 
